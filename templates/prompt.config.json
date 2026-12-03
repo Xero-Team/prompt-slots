@@ -1,0 +1,34 @@
+{
+  "mode": "replace",
+  "locale": "en-US",
+  "cache": "stable",
+  "flags": {
+    "research": true,
+    "tone-zh": true
+  },
+  "sections": [
+    { "id": "role", "file": "role.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "working-method", "file": "working-method.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "tool-use", "file": "tool-use.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "builtin-tools", "file": "builtin-tools.hbs", "scope": "stable", "cache": "stable" },
+    { "id": "skills", "file": "skills.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "communication", "file": "communication.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "code-quality", "file": "code-quality.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "testing", "file": "testing.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "version-control", "file": "version-control.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "tone", "file": "tone.hbs", "scope": "stable", "cache": "stable", "when": ["tone-zh"] },
+    { "id": "system-reminder", "file": "system-reminder.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "environment", "file": "environment.hbs", "scope": "stable", "cache": "stable" },
+    { "id": "safety", "file": "safety.hbs", "scope": "stable", "cache": "stable" },
+    { "id": "research", "file": "research.hbs", "scope": "stable", "cache": "stable", "when": ["research"] },
+    { "id": "downloads", "file": "downloads.hbs", "scope": "stable", "cache": "immutable" },
+    { "id": "harness", "file": "harness.hbs", "scope": "stable", "cache": "stable" },
+    {
+      "id": "runtime",
+      "file": "runtime.hbs",
+      "scope": "dynamic",
+      "cache": "volatile",
+      "reason": "per-request token usage, window occupancy and clock"
+    }
+  ]
+}

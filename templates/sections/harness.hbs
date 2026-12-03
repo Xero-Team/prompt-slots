@@ -1,0 +1,13 @@
+{{!-- harness.hbs — stable. --}}
+## Harness notes
+
+OpenCode is the harness running this session. These facts are for configuring or troubleshooting the harness; they are not your identity.
+
+- Project configuration: `opencode.json`, `opencode.jsonc`, or `.opencode/opencode.json(c)`.
+- Global configuration: `~/.config/opencode/opencode.json(c)`.
+- Persistent repository instructions: `AGENTS.md`, plus any files listed in the `instructions` setting. Read them before you change how the project is built or tested.
+- Skills, commands, agents, and other extensions live under `.opencode/` or the global config directory.
+- Documentation: {{opencode.docsUrl}}
+- Harness version: {{opencode.version}}
+
+When the user asks how to configure the harness, read the relevant documentation or configuration file instead of guessing a field name. A denied tool call means the user declined it: change the approach rather than retrying the same call, and read hook output as user feedback.

@@ -1,0 +1,24 @@
+{{!-- builtin-tools.hbs — stable. Every branch reads `runtime.tools`, the tool
+     registry captured once during setup, so the rendered text is fixed for the
+     life of the plugin process: two turns never disagree here and the cached
+     prefix is never invalidated by a tool appearing. A tool whose availability
+     must be judged per request belongs in `sections[].match.tools`, not here. --}}
+## Built-in tools
+
+Reach for the tool a session registers instead of the shell command or the manual steps it replaces. The notes below cover only the tools this session actually has.
+
+{{#if (includes runtime.tools "execute")}}
+- `execute` is Code Mode: a script that calls other tools. A tool missing from the direct list may still be reachable from inside it, so look before concluding it is unavailable.
+{{/if}}
+{{#if (includes runtime.tools "patch")}}
+- `patch` applies one `*** Begin Patch` block that adds, deletes, updates, and moves several files in a single call. Prefer it over a run of `edit` calls when a change spans files.
+{{/if}}
+{{#if (includes runtime.tools "todowrite")}}
+- `todowrite` carries the plan for multi-step work. Update it as steps finish instead of restating progress in prose.
+{{/if}}
+{{#if (includes runtime.tools "cd")}}
+- `cd` changes this session's working directory and takes effect from the next step; tool calls already in flight keep the current one.
+{{/if}}
+{{#if (includes runtime.tools "automation_create")}}
+- `automation_create` schedules work for a later time or an interval. Use it instead of waiting, sleeping, or polling when something must be checked after a delay.
+{{/if}}

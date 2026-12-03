@@ -1,0 +1,852 @@
+{
+  "info": {
+    "id": "ses_e5268be02ffeaX4yG3hSeLMMmd",
+    "title": "tail 和 system 的缓存破坏差异",
+    "model": { "id": "cn:hy4free", "providerID": "workbuddy-public", "variant": "default" },
+    "tokens": { "input": 1251491, "output": 29224, "reasoning": 128976, "cache": { "read": 10796800, "write": 0 } }
+  },
+  "messages": [
+    { "type": "model-switched" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 6666, "output": 28, "reasoning": 213, "cache": { "read": 256, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 6785, "output": 81, "reasoning": 89, "cache": { "read": 256, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 8672, "output": 88, "reasoning": 363, "cache": { "read": 3200, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 18802, "output": 59, "reasoning": 2104, "cache": { "read": 768, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 15473, "output": 543, "reasoning": 2192, "cache": { "read": 6976, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3561, "output": 117, "reasoning": 1176, "cache": { "read": 19456, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 25511, "output": 110, "reasoning": 1529, "cache": { "read": 832, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5703, "output": 70, "reasoning": 51, "cache": { "read": 22912, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 29711, "output": 53, "reasoning": 0, "cache": { "read": 256, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 30612, "output": 117, "reasoning": 914, "cache": { "read": 256, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 31869, "output": 46, "reasoning": 29, "cache": { "read": 0, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "glob", "status": "completed" },
+        { "type": "tool", "name": "glob", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 31986, "output": 110, "reasoning": 0, "cache": { "read": 0, "write": 0 } },
+      "content": [
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1088, "output": 53, "reasoning": 38, "cache": { "read": 31744, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3505, "output": 53, "reasoning": 20, "cache": { "read": 29888, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3164, "output": 53, "reasoning": 816, "cache": { "read": 30784, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2608, "output": 64, "reasoning": 0, "cache": { "read": 31872, "write": 0 } },
+      "content": [{ "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 874, "output": 962, "reasoning": 2706, "cache": { "read": 34368, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 35965, "output": 74, "reasoning": 340, "cache": { "read": 256, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "skill", "status": "completed" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4129, "output": 101, "reasoning": 129, "cache": { "read": 35136, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "webfetch", "status": "completed" },
+        { "type": "tool", "name": "webfetch", "status": "completed" },
+        { "type": "tool", "name": "webfetch", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 9168, "output": 30, "reasoning": 56, "cache": { "read": 33280, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "webfetch", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 14885, "output": 54, "reasoning": 106, "cache": { "read": 39168, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 25054, "output": 271, "reasoning": 1194, "cache": { "read": 32768, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 22546, "output": 162, "reasoning": 0, "cache": { "read": 36096, "write": 0 } },
+      "content": [
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5933, "output": 106, "reasoning": 0, "cache": { "read": 53952, "write": 0 } },
+      "content": [
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2798, "output": 72, "reasoning": 25, "cache": { "read": 57728, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 931, "output": 55, "reasoning": 0, "cache": { "read": 59776, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2547, "output": 84, "reasoning": 0, "cache": { "read": 58560, "write": 0 } },
+      "content": [{ "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 20006, "output": 125, "reasoning": 34, "cache": { "read": 42368, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 790, "output": 106, "reasoning": 0, "cache": { "read": 62272, "write": 0 } },
+      "content": [
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 801, "output": 50, "reasoning": 0, "cache": { "read": 62976, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 427, "output": 102, "reasoning": 2563, "cache": { "read": 63680, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4050, "output": 32, "reasoning": 90, "cache": { "read": 60416, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5061, "output": 78, "reasoning": 1457, "cache": { "read": 60992, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2264, "output": 99, "reasoning": 909, "cache": { "read": 64384, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 6330, "output": 108, "reasoning": 2554, "cache": { "read": 60608, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 67511, "output": 55, "reasoning": 0, "cache": { "read": 0, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1222, "output": 1450, "reasoning": 4079, "cache": { "read": 66560, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 66437, "output": 146, "reasoning": 774, "cache": { "read": 2816, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "shell", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 7782, "output": 109, "reasoning": 2021, "cache": { "read": 66816, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 77710, "output": 157, "reasoning": 4094, "cache": { "read": 256, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "shell", "status": "completed" },
+        { "type": "tool", "name": "grep", "status": "error" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 10808, "output": 25, "reasoning": 0, "cache": { "read": 67392, "write": 0 } },
+      "content": [{ "type": "tool", "name": "glob", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3827, "output": 52, "reasoning": 0, "cache": { "read": 74496, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 673, "output": 304, "reasoning": 2016, "cache": { "read": 78080, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "shell", "status": "completed" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 10482, "output": 83, "reasoning": 2334, "cache": { "read": 68864, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 15917, "output": 40, "reasoning": 0, "cache": { "read": 65984, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4396, "output": 31, "reasoning": 3445, "cache": { "read": 77888, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 789, "output": 140, "reasoning": 3497, "cache": { "read": 81792, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 6496, "output": 139, "reasoning": 3630, "cache": { "read": 78208, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 51141, "output": 55, "reasoning": 0, "cache": { "read": 33856, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2873, "output": 143, "reasoning": 0, "cache": { "read": 82496, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1371, "output": 1954, "reasoning": 3646, "cache": { "read": 84608, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 9277, "output": 156, "reasoning": 6767, "cache": { "read": 78656, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5071, "output": 156, "reasoning": 2465, "cache": { "read": 85248, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4773, "output": 122, "reasoning": 0, "cache": { "read": 85888, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 91598, "output": 167, "reasoning": 0, "cache": { "read": 256, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2066, "output": 170, "reasoning": 0, "cache": { "read": 90240, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 905, "output": 105, "reasoning": 0, "cache": { "read": 91776, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4045, "output": 99, "reasoning": 22, "cache": { "read": 90560, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 10490, "output": 137, "reasoning": 7446, "cache": { "read": 84928, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2013, "output": 44, "reasoning": 2845, "cache": { "read": 94528, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5301, "output": 163, "reasoning": 8313, "cache": { "read": 92224, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5273, "output": 143, "reasoning": 0, "cache": { "read": 92608, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1003, "output": 137, "reasoning": 13146, "cache": { "read": 97408, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3077, "output": 3207, "reasoning": 24413, "cache": { "read": 96448, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "write", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4366, "output": 122, "reasoning": 0, "cache": { "read": 98304, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 23964, "output": 167, "reasoning": 0, "cache": { "read": 78848, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 406, "output": 115, "reasoning": 0, "cache": { "read": 102592, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5341, "output": 142, "reasoning": 0, "cache": { "read": 97792, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 103292, "output": 138, "reasoning": 0, "cache": { "read": 0, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 409, "output": 151, "reasoning": 54, "cache": { "read": 103040, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "edit", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 451, "output": 483, "reasoning": 0, "cache": { "read": 103168, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 749, "output": 65, "reasoning": 1085, "cache": { "read": 103360, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 9598, "output": 56, "reasoning": 0, "cache": { "read": 95296, "write": 0 } },
+      "content": [{ "type": "tool", "name": "grep", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5665, "output": 573, "reasoning": 0, "cache": { "read": 99456, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3297, "output": 59, "reasoning": 0, "cache": { "read": 102400, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2183, "output": 180, "reasoning": 4583, "cache": { "read": 105216, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "edit", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4048, "output": 267, "reasoning": 0, "cache": { "read": 103552, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3109, "output": 577, "reasoning": 0, "cache": { "read": 104768, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3440, "output": 98, "reasoning": 0, "cache": { "read": 105024, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1061, "output": 206, "reasoning": 0, "cache": { "read": 107520, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 4799, "output": 196, "reasoning": 0, "cache": { "read": 104000, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 654, "output": 177, "reasoning": 0, "cache": { "read": 108352, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 714, "output": 107, "reasoning": 0, "cache": { "read": 108480, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 201, "output": 140, "reasoning": 0, "cache": { "read": 109120, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 809, "output": 79, "reasoning": 0, "cache": { "read": 108672, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2569, "output": 113, "reasoning": 0, "cache": { "read": 107008, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1931, "output": 125, "reasoning": 0, "cache": { "read": 107776, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 924, "output": 103, "reasoning": 0, "cache": { "read": 108928, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 215, "output": 72, "reasoning": 0, "cache": { "read": 109760, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 178, "output": 486, "reasoning": 0, "cache": { "read": 109888, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "write", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1324, "output": 31, "reasoning": 0, "cache": { "read": 109248, "write": 0 } },
+      "content": [{ "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1588, "output": 138, "reasoning": 0, "cache": { "read": 110464, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 272, "output": 887, "reasoning": 0, "cache": { "read": 111936, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 979, "output": 1991, "reasoning": 0, "cache": { "read": 112128, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "write", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2064, "output": 483, "reasoning": 0, "cache": { "read": 113024, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 582, "output": 150, "reasoning": 0, "cache": { "read": 115008, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 241, "output": 85, "reasoning": 0, "cache": { "read": 115520, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 445, "output": 93, "reasoning": 41, "cache": { "read": 115648, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "edit", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 239, "output": 70, "reasoning": 0, "cache": { "read": 115968, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 329, "output": 83, "reasoning": 0, "cache": { "read": 116096, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 177, "output": 70, "reasoning": 0, "cache": { "read": 116352, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 208, "output": 81, "reasoning": 76, "cache": { "read": 116416, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 6810, "output": 131, "reasoning": 0, "cache": { "read": 109952, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 328, "output": 70, "reasoning": 0, "cache": { "read": 116672, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 8244, "output": 143, "reasoning": 0, "cache": { "read": 109312, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1176, "output": 113, "reasoning": 0, "cache": { "read": 116544, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 8714, "output": 322, "reasoning": 0, "cache": { "read": 109376, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1448, "output": 114, "reasoning": 170, "cache": { "read": 117632, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1199, "output": 578, "reasoning": 0, "cache": { "read": 118016, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2869, "output": 70, "reasoning": 93, "cache": { "read": 116928, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 10516, "output": 147, "reasoning": 698, "cache": { "read": 109632, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "edit", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 634, "output": 136, "reasoning": 0, "cache": { "read": 119680, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1436, "output": 259, "reasoning": 0, "cache": { "read": 119104, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3667, "output": 88, "reasoning": 0, "cache": { "read": 117248, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 987, "output": 319, "reasoning": 1309, "cache": { "read": 120064, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "edit", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 57390, "output": 205, "reasoning": 0, "cache": { "read": 64000, "write": 0 } },
+      "content": [{ "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1168, "output": 276, "reasoning": 0, "cache": { "read": 120448, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1334, "output": 253, "reasoning": 0, "cache": { "read": 120576, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "error" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2054, "output": 130, "reasoning": 0, "cache": { "read": 120192, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3591, "output": 686, "reasoning": 0, "cache": { "read": 118976, "write": 0 } },
+      "content": [{ "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2188, "output": 34, "reasoning": 304, "cache": { "read": 121536, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 3029, "output": 329, "reasoning": 346, "cache": { "read": 121280, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "edit", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 56947, "output": 105, "reasoning": 0, "cache": { "read": 67712, "write": 0 } },
+      "content": [{ "type": "text" }, { "type": "tool", "name": "edit", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2609, "output": 70, "reasoning": 0, "cache": { "read": 122176, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1324, "output": 166, "reasoning": 0, "cache": { "read": 123648, "write": 0 } },
+      "content": [{ "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 609, "output": 41, "reasoning": 57, "cache": { "read": 124544, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "read", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 513, "output": 76, "reasoning": 0, "cache": { "read": 124864, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1308, "output": 122, "reasoning": 203, "cache": { "read": 124224, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "read", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1039, "output": 85, "reasoning": 223, "cache": { "read": 125056, "write": 0 } },
+      "content": [{ "type": "reasoning" }, { "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 918, "output": 469, "reasoning": 0, "cache": { "read": 125312, "write": 0 } },
+      "content": [{ "type": "text" }]
+    },
+    { "type": "idle" },
+    { "type": "user", "text": "[redacted:user]" },
+    {
+      "type": "assistant",
+      "tokens": { "input": 5154, "output": 221, "reasoning": 95, "cache": { "read": 121600, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "grep", "status": "completed" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 1703, "output": 127, "reasoning": 29, "cache": { "read": 126144, "write": 0 } },
+      "content": [
+        { "type": "reasoning" },
+        { "type": "text" },
+        { "type": "tool", "name": "shell", "status": "completed" }
+      ]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 2247, "output": 83, "reasoning": 0, "cache": { "read": 126464, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    },
+    {
+      "type": "assistant",
+      "tokens": { "input": 805, "output": 81, "reasoning": 0, "cache": { "read": 128256, "write": 0 } },
+      "content": [{ "type": "tool", "name": "shell", "status": "completed" }]
+    }
+  ]
+}

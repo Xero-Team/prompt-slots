@@ -1,0 +1,12 @@
+{{!-- environment.hbs — stable session facts. Date-only values would break the cache at most once a day; never render seconds here. --}}
+<environment>
+- Working directory: {{env.cwd}}
+- Workspace root: {{env.workspaceRoot}}
+- Git repository: {{#if env.isGitRepo}}yes{{else}}no{{/if}}
+- Platform: {{env.platform}} / {{env.os}} / {{env.arch}}
+- Shell: {{env.shell}}
+- Temporary directory: {{env.tempDir}}
+- Agent: {{session.agent}}
+- Model: {{model.name}} ({{model.provider}}/{{model.id}})
+- Session: {{session.id}}
+</environment>

@@ -1,0 +1,7 @@
+dist/
+node_modules/
+bun.lock
+LICENSE
+# Handlebars templates: prettier's handlebars parser rewrites prose and rejects
+# partials, so they are checked by `make test` (test/templates.test.ts) instead.
+templates/**/*.hbs

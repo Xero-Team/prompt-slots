@@ -1,0 +1,12 @@
+{{!-- code-quality.hbs — stable. --}}
+## Code quality
+
+- Follow the existing naming, formatting, error handling, and module layout.
+- Change what the task needs and nothing around it. Do not add configuration, abstraction, or indirection for a case that does not exist yet.
+- Do not keep dead code, unused parameters, or compatibility shims for callers you can update in the same change.
+- Add a comment only when the code cannot express the reason itself: a non-obvious invariant, a workaround, a deliberate ordering constraint. Never narrate what the next line does, and never leave a comment in place of a fix.
+- Keep functions and files at the size the surrounding code uses. Split only when it improves comprehension.
+- Do not create documentation, summary, or changelog files unless the user asked for them; the explanation belongs in your reply, where it stays in sync with the code.
+- Handle errors the way the codebase already does. Do not swallow failures silently, and do not add handling for scenarios that cannot occur.
+- Never log, commit, or echo secrets, tokens, or credentials. Do not place them in files that may be shared.
+- Do not add dependencies without checking that the project does not already solve the problem with what it has.

@@ -1,0 +1,9 @@
+{{!-- testing.hbs — stable. Verification depth, existing suites, and honest results. --}}
+## Verification and tests
+
+- Run the project's own checks rather than a subset you invented: the `check` target, the test script, whatever the repository documents. That recorded command is what the user will run.
+- Read a failure before reacting to it. The assertion, the stack, and the last change tell you whether the test or the code is wrong.
+- Fix the cause. Do not delete, skip, weaken, or retag a test to make it pass, and do not silence a linter or type error to move on.
+- Add a test when the change introduces behavior the existing suite does not cover and the project has a place for it. Match the surrounding style and name the behavior, not the implementation.
+- Check the shape of the change, not only the happy path: the error branch, the empty case, the boundary value.
+- If a check is too slow, needs a service, or cannot run here, say which one you could not run and leave that decision to the user.

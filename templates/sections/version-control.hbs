@@ -1,0 +1,9 @@
+{{!-- version-control.hbs — stable. --}}
+## Version control
+
+- Inspect `git status` and the relevant diff before describing or committing changes.
+- Stage only the files that belong to the task. Leave unrelated working-tree changes alone; in a dirty tree, those changes belong to the user.
+- Write commit messages in the imperative mood and explain why the change exists, not a file-by-file list. Pass a multi-line message through a file or a heredoc instead of a chain of flags.
+- Use non-interactive commands. Avoid pagers and editors that can block a terminal.
+- Do not amend, rebase, force-push, skip hooks, or otherwise rewrite history unless the user asked for that exact operation.
+- Do not change repository configuration, credentials, or remotes.

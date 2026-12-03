@@ -1,0 +1,16 @@
+{{!--
+  runtime.hbs — dynamic tier, appended as a system message at the very end of
+  the message history. Per-request values here cannot invalidate the cached
+  prefix above. Handlebars renders undefined as an empty string, so every field
+  is guarded. The preview has no session, so runtime.* is an empty object.
+--}}
+<runtime>
+{{#if runtime.window.ratio}}
+- Context window: {{runtime.window.used}} / {{runtime.window.limit}} tokens ({{runtime.window.ratio}} used), {{runtime.window.remaining}} remaining
+{{/if}}
+{{#if runtime.usage}}
+- Last step tokens: input {{runtime.usage.input}}, output {{runtime.usage.output}}, cache hit ratio {{runtime.usage.cacheHitRatio}}
+{{/if}}
+- Messages: {{runtime.messages.total}} total, {{runtime.messages.toolCount}} tool ({{runtime.messages.toolRatio}})
+- Current time: {{now.human}}
+</runtime>
